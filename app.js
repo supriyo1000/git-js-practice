@@ -1,4 +1,7 @@
 console.log("Starting calculator app...");
+console.log("Calculator version 1.0.0");
+console.log("Starting calculator app...");
+
 
 function add(a, b) {
   return a + b;
