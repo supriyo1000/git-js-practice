@@ -18,6 +18,12 @@ function divide(a, b) {
   return a / b;
 }
 
+// New feature: apply discount on an amount
+function applyDiscount(amount, percent) {
+  return amount - (amount * percent) / 100;
+}
+
 console.log("add(2, 3) =", add(2, 3));
 console.log("multiply(2, 3) =", multiply(2, 3));
 console.log("divide(10, 2) =", divide(10, 2));
+console.log("applyDiscount(1000, 10) =", applyDiscount(1000, 10));
