@@ -24,6 +24,7 @@ let nums3 = [1,3];
 let nums4 = [2];
 // merged array = [1,2,3,4] and median is (2 + 3) / 2 = 2.5.
 
+// findMedianSortedArrays function
 var findMedianSortedArrays = function(nums1, nums2) {
   let merge = nums1.concat(nums2);
   merge = merge.sort(function(a,b) {return a-b});
