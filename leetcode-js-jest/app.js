@@ -33,7 +33,7 @@ var findMedianSortedArrays = function(nums1, nums2) {
   console.log(flen , halfflen , (flen)%2);
   
   let median;
-  if((flen)%2 === 0){
+  if((flen)%2 === 1){
     median = (merge[halfflen-1] + merge[halfflen])/2
   } else {
     median = merge[halfflen]
