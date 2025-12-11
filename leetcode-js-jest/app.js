@@ -15,7 +15,33 @@ function getIndeces (nums , target) {
     }
 }
 
-const x = getIndeces(nums , target);
-console.log(x);
+// const x = getIndeces(nums , target);
+// console.log(x);
 
-module.exports = {getIndeces}
+let nums1 = [1,2];
+let nums2 = [3,4];
+let nums3 = [1,3];
+let nums4 = [2];
+// merged array = [1,2,3,4] and median is (2 + 3) / 2 = 2.5.
+
+var findMedianSortedArrays = function(nums1, nums2) {
+  let merge = nums1.concat(nums2);
+  merge = merge.sort(function(a,b) {return a-b});
+  let flen = merge.length;
+  let halfflen = Math.floor(flen/2);
+  console.log(merge);
+  console.log(flen , halfflen , (flen)%2);
+  
+  let median;
+  if((flen)%2 === 0){
+    median = (merge[halfflen-1] + merge[halfflen])/2
+  } else {
+    median = merge[halfflen]
+  }
+  return median
+};
+
+console.log(findMedianSortedArrays(nums1,nums2));
+
+
+module.exports = {getIndeces , findMedianSortedArrays}
