@@ -2,4 +2,12 @@ function add(a, b) {
   return a + b;
 }
 
-module.exports = { add };
+// # edit calc.js
+
+function subtract(a, b) {
+  return a-b;
+}
+
+
+
+module.exports = { add , subtract};
