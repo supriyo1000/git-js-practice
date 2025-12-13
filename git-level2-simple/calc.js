@@ -12,4 +12,6 @@ function multiply(a, b) {
   return a * b;
 }
 
+// calculator utilities
+
 module.exports = { add , subtract , multiply};
